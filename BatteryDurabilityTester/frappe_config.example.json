@@ -1,0 +1,8 @@
+{
+  "url": "https://your-site.frappe.cloud",
+  "api_key": "",
+  "api_secret": "",
+  "doctype": "Battery Test",
+  "serial_field": "motherboard_serial",
+  "file_field": "test_report"
+}
